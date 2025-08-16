@@ -1,4 +1,4 @@
-# Hi there 👋, I'm Precious  
+# Hi there 👋, I'm Stephanie 
 
 💡 Data Analyst | Problem Solver | Data Storyteller  
 
